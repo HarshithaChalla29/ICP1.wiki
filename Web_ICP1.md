@@ -8,7 +8,7 @@ As part of this module, below are the tasks given.
 
 I have signed up Jetbrains account using my student email.
 
-
+![](https://github.com/HarshithaChalla29/Demo/blob/main/Documentation/WebStorm.JPG)
 
 **2.Create a GitHub account. Create a repository in remote GitHub. Clone it to the local machine. Create 2 (Source and Documentation) directories in local GitHub**
 
