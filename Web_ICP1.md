@@ -20,11 +20,12 @@ Creating new repository
 
 Cloning into local machine
 ![](https://github.com/HarshithaChalla29/Demo/blob/main/Documentation/Task_2_2.JPG)
-
+Creation of Source and documentation foleders
+![](https://github.com/HarshithaChalla29/Demo/blob/main/Documentation/Task_2_3.JPG)
 
 **3.Take screenshots of a repository creation and put them in the documentation folder in the local repository and sync it to the remote repository**
 
-I have created two folders under Demo namely source and Documentation where the documentation contains all the screenshots of the ICP.
+I have taken screenshots of all the tasks of ICP1 and placed them in documentation folder.
 ![](https://github.com/HarshithaChalla29/Demo/blob/main/Documentation/Task_3.JPG)
 
 
